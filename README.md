@@ -1,16 +1,45 @@
 ## Hi there 👋
 
-<!--
-**ganeshdevsahadevan-hub/ganeshdevsahadevan-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **[`Ganeshdev Sahadevan`](www.linkedin.com/in/ganeshdevsahadevan)**,  Analyst with experience in HR Data analytics, Learning and Talent, leveraging Excel, Power BI, SQL to analyse KPIs, optimising hiring strategies and transforming large amounts of datasets into actionable insights. 
 
-Here are some ideas to get you started:
+<details>
+  <summary>More about me</summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Name**: Ganeshdev Sahadevan
+- **From**: India
+- **Behavioural & People Analyst** | **HR Analyst** | **Organisational Psychology**
+- Continuously improving my knowledge of **HR Analystics, Behavioural Science, Organisational Psychology**.
+
+</details>
+<br>
+
+---
+
+<h2 id="knowledge_skills" align=''> Knowledge & Skills </h2>
+
+<br>
+
+<div style="border: 2px solid #22F700; border-radius: 10px; padding: 20px; margin-bottom: 20px;">
+  <div align="left" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+      <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql" />
+      <img src="https://img.shields.io/badge/Power%20BI-000000?style=for-the-badge&logo=powerbi" />
+      <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python" />
+      <img src="https://img.shields.io/badge/SPSS-000000?style=for-the-badge&logo=ibm" />
+      <img src="https://img.shields.io/badge/R-000000?style=for-the-badge&logo=r" />
+
+
+  </div>
+</div>
+
+---
+
+<h2 id="Projects" align=''> Projects </h2>
+
+
+| **Project**      | **Description**                                                                                  |
+|-------------------|--------------------------------------------------------------------------------------------------|
+| **[Project 1](https://github.com/)**    | Short Description |
+| **[Project 2](https://github.com/)**    | Short Description |
+| **[Project 3](https://github.com/)**    | Short Description | 
+
+---
